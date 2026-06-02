@@ -17,6 +17,7 @@ MS Robotics & Autonomous Systems student at Arizona State University, focused on
 | [AI Job Hunter Automation](https://github.com/koustubhks/ai-job-hunter-automation) | Automation | Multi-source job discovery with AI scoring, state tracking, Playwright scraping, and Discord alerts. |
 | [LLM-Controlled Robot Pick and Place](https://github.com/koustubhks/llm-controlled-robot-pick-place) | Agentic robotics | Natural-language robot control with LLM tool calling, camera capture, and Dobot pick/place primitives. |
 | [Vision-Guided Maze Solving Robot](https://github.com/koustubhks/vision-guided-maze-solving-robot) | Computer vision robotics | OpenCV maze detection, homography, BFS path planning, overlays, and robot execution scripts. |
+| [SO-100 Laundry Folding Imitation Learning](https://github.com/koustubhks/s0-100-laundry-folding) | Robot learning | Group robotics project for SO-series arm teleoperation, demo collection, ACT/ACT++ training, and laundry-folding imitation. |
 
 ## Technical Toolkit
 
@@ -25,4 +26,3 @@ Python, C++, ROS 2, PyTorch, OpenCV, MATLAB/Simulink, CARLA, Playwright, SQLite,
 ## What I Am Building Next
 
 I am building toward a portfolio-grade tabletop manipulation system: collect teleoperation demonstrations, train an imitation policy, and scale from single-object pick-and-place to language-guided clutter sorting.
-
